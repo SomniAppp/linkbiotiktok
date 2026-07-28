@@ -1,0 +1,412 @@
+/* =========================================================
+   RESET E BASE
+   ========================================================= */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background-color: #0a0a0a;
+  color: #ffffff;
+  font-family: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  justify-content: center;
+  overflow-x: hidden;
+  position: relative;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+/* =========================================================
+   ELEMENTOS DECORATIVOS DE FUNDO (circuitos, hexágonos, pontos)
+   ========================================================= */
+.bg-decor {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.bg-decor__circuit {
+  position: absolute;
+  width: 220px;
+  height: 220px;
+  opacity: 0.12;
+}
+
+.bg-decor__circuit--top-left {
+  top: -20px;
+  left: -30px;
+}
+
+.bg-decor__circuit--top-right {
+  top: -10px;
+  right: -30px;
+}
+
+.bg-decor__hexagon {
+  position: absolute;
+  width: 90px;
+  height: 52px;
+  background: transparent;
+  border: 1.5px solid rgba(33, 150, 243, 0.15);
+  clip-path: polygon(25% 0%, 75% 0%, 100% 50%, 75% 100%, 25% 100%, 0% 50%);
+}
+
+.bg-decor__hexagon--1 {
+  top: 8%;
+  right: 8%;
+  transform: rotate(15deg);
+}
+
+.bg-decor__hexagon--2 {
+  bottom: 12%;
+  left: 5%;
+  width: 60px;
+  height: 36px;
+  transform: rotate(-10deg);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+.bg-decor__dots {
+  position: absolute;
+  width: 100px;
+  height: 100px;
+  background-image: radial-gradient(rgba(33, 150, 243, 0.25) 1px, transparent 1px);
+  background-size: 16px 16px;
+  opacity: 0.5;
+}
+
+.bg-decor__dots--1 {
+  top: 4%;
+  left: 55%;
+}
+
+.bg-decor__dots--2 {
+  bottom: 6%;
+  right: 10%;
+}
+
+/* =========================================================
+   CONTAINER PRINCIPAL
+   ========================================================= */
+.container {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  max-width: 480px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 48px 24px 32px;
+}
+
+/* =========================================================
+   SEÇÃO DA FOTO DE PERFIL
+   ========================================================= */
+.profile {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.profile__photo-wrapper {
+  position: relative;
+  width: 108px;
+  height: 108px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* Efeito de brilho/glow ao redor da foto */
+  box-shadow:
+    0 0 0 3px rgba(255, 255, 255, 0.9),
+    0 0 24px 4px rgba(33, 150, 243, 0.35),
+    0 0 48px 8px rgba(33, 150, 243, 0.15);
+}
+
+.profile__photo {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #1a1a1a;
+}
+
+/* Estado de fallback caso a imagem ainda não exista em assets/ */
+.profile__photo-wrapper--empty {
+  background: radial-gradient(circle at 30% 30%, #1e1e1e, #0d0d0d);
+}
+
+/* Logo iFixPro */
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 18px;
+  padding: 8px 18px;
+  border-radius: 999px;
+  background: linear-gradient(180deg, #161616, #0d0d0d);
+  border: 1px solid #2a2a2a;
+}
+
+.logo__icon {
+  width: 18px;
+  height: 18px;
+  flex-shrink: 0;
+}
+
+.logo__text {
+  font-weight: 700;
+  font-size: 18px;
+  letter-spacing: 0.3px;
+  display: flex;
+  align-items: baseline;
+}
+
+.logo__i {
+  color: #ffffff;
+}
+
+.logo__fix {
+  color: #ffffff;
+}
+
+/* Efeito metálico/prata em "Pro" */
+.logo__pro {
+  background: linear-gradient(180deg, #f5f5f5 0%, #b8b8b8 45%, #e8e8e8 55%, #8c8c8c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+  margin-left: 1px;
+}
+
+/* =========================================================
+   SEÇÃO PRINCIPAL: FRASE, DIVISOR, SUBTÍTULO E BOTÕES
+   ========================================================= */
+.main {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-top: 36px;
+}
+
+/* Frase de destaque em duas linhas */
+.tagline {
+  text-align: center;
+  text-transform: uppercase;
+  letter-spacing: 1.5px;
+  font-size: 15px;
+  font-weight: 400;
+  color: #d9d9d9;
+  line-height: 1.7;
+}
+
+.tagline__line {
+  display: block;
+}
+
+.tagline strong {
+  font-weight: 700;
+  color: #ffffff;
+}
+
+/* Linha divisória decorativa com brilho central */
+.divider {
+  width: 100%;
+  max-width: 220px;
+  height: 1px;
+  margin: 24px 0;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(33, 150, 243, 0.6) 50%,
+    transparent 100%
+  );
+  box-shadow: 0 0 8px 0 rgba(33, 150, 243, 0.4);
+}
+
+/* Subtítulo */
+.subtitle {
+  text-align: center;
+  font-size: 14px;
+  font-weight: 400;
+  color: #b3b3b3;
+  line-height: 1.6;
+  max-width: 340px;
+}
+
+/* =========================================================
+   BOTÕES DE LINK (CARDS)
+   ========================================================= */
+.links {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 32px;
+}
+
+.link-card {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  padding: 16px 18px;
+  background-color: #141414;
+  border: 1px solid #2a2a2a;
+  border-radius: 18px;
+  transition: transform 0.2s ease, border-color 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.link-card:hover,
+.link-card:focus-visible {
+  transform: translateY(-3px);
+  border-color: rgba(33, 150, 243, 0.5);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35), 0 0 16px rgba(33, 150, 243, 0.15);
+}
+
+.link-card:active {
+  transform: translateY(-1px);
+}
+
+/* Ícone dentro do card */
+.link-card__icon {
+  flex-shrink: 0;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.link-card__icon svg {
+  width: 22px;
+  height: 22px;
+}
+
+.link-card__icon-img {
+  width: 100%;
+  height: 100%;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+/* Ícone de circuito/tecnologia com glow azul neon */
+.link-card__icon--tech {
+  background: rgba(33, 150, 243, 0.08);
+  filter: drop-shadow(0 0 6px rgba(33, 150, 243, 0.5));
+}
+
+/* Ícone do WhatsApp dentro de círculo verde */
+.link-card__icon--whatsapp {
+  background: #25d366;
+}
+
+/* Textos do card */
+.link-card__text {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.link-card__small {
+  font-size: 12px;
+  font-weight: 400;
+  color: #b3b3b3;
+}
+
+.link-card__big {
+  font-size: 15px;
+  font-weight: 700;
+  color: #ffffff;
+  line-height: 1.3;
+}
+
+/* Seta à direita do card */
+.link-card__arrow {
+  flex-shrink: 0;
+  font-size: 18px;
+  font-weight: 400;
+  color: #6b6b6b;
+  transition: transform 0.2s ease, color 0.2s ease;
+}
+
+.link-card:hover .link-card__arrow {
+  transform: translateX(3px);
+  color: #2196f3;
+}
+
+/* =========================================================
+   RODAPÉ
+   ========================================================= */
+.footer {
+  margin-top: auto;
+  padding-top: 40px;
+  text-align: center;
+}
+
+.footer p {
+  font-size: 11px;
+  color: #5c5c5c;
+  letter-spacing: 0.3px;
+}
+
+/* =========================================================
+   RESPONSIVIDADE
+   ========================================================= */
+
+/* Telas bem pequenas (ex: 320px) */
+@media (max-width: 360px) {
+  .container {
+    padding: 36px 16px 24px;
+  }
+
+  .tagline {
+    font-size: 13px;
+  }
+
+  .link-card__big {
+    font-size: 14px;
+  }
+}
+
+/* Desktop: centraliza com margens, sem esticar */
+@media (min-width: 481px) {
+  body {
+    background: radial-gradient(circle at 50% 0%, #121212 0%, #000000 60%);
+  }
+
+  .container {
+    padding-top: 64px;
+    padding-bottom: 48px;
+  }
+}

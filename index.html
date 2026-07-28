@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>iFixPro | Assistência Técnica Especializada</title>
+  <meta name="description" content="Assistência técnica especializada para celulares, tablets e muito mais. Fale com a iFixPro.">
+
+  <!-- Ícone da aba do navegador -->
+  <!-- Substituir por assets/logo.png -->
+  <link rel="icon" type="image/png" href="assets/logo.png">
+
+  <!-- Fontes do Google Fonts: Poppins -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Estilos da página -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Elementos decorativos de fundo (linhas de circuito, pontos, hexágonos) -->
+  <div class="bg-decor" aria-hidden="true">
+    <svg class="bg-decor__circuit bg-decor__circuit--top-left" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M10 10 H60 V50 H110 V90" stroke="#2196f3" stroke-width="1.5"/>
+      <circle cx="10" cy="10" r="3" fill="#2196f3"/>
+      <circle cx="60" cy="50" r="3" fill="#2196f3"/>
+      <circle cx="110" cy="90" r="3" fill="#2196f3"/>
+      <path d="M30 80 H80 V130" stroke="#2196f3" stroke-width="1.5"/>
+      <circle cx="80" cy="130" r="3" fill="#2196f3"/>
+    </svg>
+    <svg class="bg-decor__circuit bg-decor__circuit--top-right" viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+      <path d="M190 20 H140 V60 H90 V100" stroke="#2196f3" stroke-width="1.5"/>
+      <circle cx="190" cy="20" r="3" fill="#2196f3"/>
+      <circle cx="140" cy="60" r="3" fill="#2196f3"/>
+      <circle cx="90" cy="100" r="3" fill="#2196f3"/>
+      <path d="M170 90 H120 V140" stroke="#2196f3" stroke-width="1.5"/>
+      <circle cx="120" cy="140" r="3" fill="#2196f3"/>
+    </svg>
+    <div class="bg-decor__hexagon bg-decor__hexagon--1"></div>
+    <div class="bg-decor__hexagon bg-decor__hexagon--2"></div>
+    <div class="bg-decor__dots bg-decor__dots--1"></div>
+    <div class="bg-decor__dots bg-decor__dots--2"></div>
+  </div>
+
+  <!-- Container principal: centraliza tudo verticalmente, largura máxima 480px -->
+  <div class="container">
+
+    <!-- Seção da foto de perfil -->
+    <header class="profile">
+      <div class="profile__photo-wrapper">
+        <img
+          src="assets/IMG_5521.jpg"
+          alt="Foto de perfil do técnico iFixPro"
+          class="profile__photo"
+          loading="lazy"
+          onerror="this.style.display='none'; this.parentElement.classList.add('profile__photo-wrapper--empty');"
+        >
+      </div>
+
+      <!-- Logo "iFixPro": ícone de celular + "i" + "Fix" (branco) + "Pro" (efeito metálico) -->
+      <div class="logo">
+        <!-- Caso prefira usar uma imagem de logo pronta, substitua o bloco abaixo por: -->
+        <!-- <img src="assets/logo.png" alt="Logo iFixPro" class="logo__image" loading="lazy"> -->
+        <svg class="logo__icon" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect x="6" y="2" width="12" height="20" rx="2.5" stroke="#ffffff" stroke-width="1.6"/>
+          <line x1="9" y1="18" x2="15" y2="18" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+        </svg>
+        <span class="logo__text">
+          <span class="logo__i">i</span><span class="logo__fix">Fix</span><span class="logo__pro">Pro</span>
+        </span>
+      </div>
+    </header>
+
+    <!-- Seção principal: frase de destaque, divisor e botões -->
+    <main class="main">
+
+      <!-- Frase de destaque -->
+      <h1 class="tagline">
+        <span class="tagline__line"><strong>TECNOLOGIA</strong> QUE RESOLVE.</span>
+        <span class="tagline__line"><strong>QUALIDADE</strong> QUE CONECTA.</span>
+      </h1>
+
+      <!-- Linha divisória decorativa com brilho central -->
+      <div class="divider" aria-hidden="true"></div>
+
+      <!-- Subtítulo -->
+      <p class="subtitle">Assistência técnica especializada para celulares, tablets e muito mais.</p>
+
+      <!-- Botões de link -->
+      <nav class="links">
+
+        <!-- Botão 1: Aplicativo -->
+        <a
+          href="https://www.appmec.in/"
+          class="link-card"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Abrir aplicativo para Loja de Celular e Assistência Técnica"
+        >
+          <span class="link-card__icon link-card__icon--tech" aria-hidden="true">
+            <img src="assets/Black Blue Minimalist Floral Logo (4).PNG" alt="" class="link-card__icon-img" loading="lazy">
+          </span>
+          <span class="link-card__text">
+            <span class="link-card__small">Aplicativo para</span>
+            <span class="link-card__big">Loja de Celular e Assistência Técnica</span>
+          </span>
+          <span class="link-card__arrow" aria-hidden="true">&gt;</span>
+        </a>
+
+        <!-- Botão 2: WhatsApp / Orçamentos -->
+        <a
+          href="https://wa.me/5519987284221?text=Ol%C3%A1!%20Vim%20pelo%20link%20da%20bio%20e%20gostaria%20de%20um%20or%C3%A7amento."
+          class="link-card"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="Falar no WhatsApp para pedir um orçamento"
+        >
+          <span class="link-card__icon link-card__icon--whatsapp" aria-hidden="true">
+            <svg viewBox="0 0 24 24" fill="#ffffff" xmlns="http://www.w3.org/2000/svg">
+              <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347z"/>
+              <path d="M12.004 2.003c-5.514 0-9.997 4.483-9.997 9.997 0 1.762.462 3.485 1.34 5.003L2 22l5.117-1.334a9.96 9.96 0 0 0 4.887 1.28h.004c5.514 0 9.997-4.483 9.997-9.997 0-2.67-1.04-5.18-2.928-7.067a9.935 9.935 0 0 0-7.073-2.879zm0 18.184h-.003a8.174 8.174 0 0 1-4.168-1.14l-.299-.177-3.037.792.81-2.96-.194-.304a8.17 8.17 0 0 1-1.252-4.398c0-4.514 3.673-8.187 8.19-8.187a8.132 8.132 0 0 1 5.792 2.4 8.128 8.128 0 0 1 2.396 5.793c0 4.514-3.674 8.181-8.235 8.181z"/>
+            </svg>
+          </span>
+          <span class="link-card__text">
+            <span class="link-card__big">Orçamentos</span>
+            <span class="link-card__small">WhatsApp</span>
+          </span>
+          <span class="link-card__arrow" aria-hidden="true">&gt;</span>
+        </a>
+
+      </nav>
+    </main>
+
+    <!-- Rodapé simples -->
+    <footer class="footer">
+      <p>&copy; <span id="ano-atual"></span> iFixPro — Todos os direitos reservados.</p>
+    </footer>
+
+  </div>
+
+  <!-- JavaScript da página -->
+  <script src="script.js"></script>
+</body>
+</html>

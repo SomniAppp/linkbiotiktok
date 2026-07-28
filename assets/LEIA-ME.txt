@@ -1,0 +1,14 @@
+Coloque aqui os seguintes arquivos:
+
+1. foto-perfil.jpg
+   - Foto circular do técnico (recomendado: quadrada, mínimo 300x300px)
+
+2. logo.png
+   - Logo "iFixPro" (recomendado: fundo transparente, PNG)
+   - Usado apenas como ícone da aba do navegador (favicon).
+   - O logo em texto/ícone já é gerado em HTML/CSS na página,
+     mas se preferir usar esta imagem no lugar, veja o comentário
+     no index.html dentro da seção "Logo iFixPro".
+
+Se os arquivos não existirem ainda, a página funciona normalmente:
+a foto de perfil fica com um fundo escuro no lugar, sem quebrar o layout.
